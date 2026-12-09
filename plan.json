@@ -634,7 +634,9 @@
       "endorse": [],
       "lat": 24.329,
       "lng": 124.1455,
-      "note": "在郵輪碼頭（新港地區）辦理：商品未拆封、帶護照與購物紀錄，辦完即登船"
+      "desc": "在郵輪碼頭（新港地區）辦理：商品未拆封、帶護照與購物紀錄，辦完即登船",
+      "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Port%20of%20Ishigaki%206.jpg?width=960",
+      "imgc": "示意圖（石垣港）"
      }
     ],
     "evening": []
@@ -678,5 +680,5 @@
  "finalized": false,
  "created": "2026-10-15T11:30:00Z",
  "_rs": 1,
- "updated": "2026-12-09T13:57:01.000Z"
+ "updated": "2026-12-09T13:57:17.000Z"
 }
