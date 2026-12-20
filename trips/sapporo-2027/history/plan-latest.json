@@ -1,0 +1,101 @@
+{
+ "roster": [
+  "帆"
+ ],
+ "items": {
+  "2027-02-12": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-13": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-14": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-15": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-16": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-17": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-18": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-19": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-20": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  },
+  "2027-02-21": {
+   "slots": {
+    "morning": [],
+    "afternoon": [],
+    "evening": []
+   },
+   "legs": {},
+   "mealMin": null
+  }
+ },
+ "deadline": "2027-02-05T22:00:00+08:00",
+ "finalized": false,
+ "created": "2026-12-20T16:30:00Z",
+ "updated": "2026-12-20T16:30:00Z"
+}
